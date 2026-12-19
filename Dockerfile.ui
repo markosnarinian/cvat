@@ -1,4 +1,4 @@
-FROM node:lts-slim AS cvat-ui
+FROM node:26.15.1-slim AS cvat-ui
 
 ENV TERM=xterm \
     LANG='C.UTF-8'  \
